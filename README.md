@@ -22,7 +22,7 @@ Here's a list of projects for this course:
 
 5. [Gram-Schmidt Process:](https://github.com/MadiRuch/MATH311_Linear_Algebra_Projects/blob/main/gram_schmidt_calculation_madi_ruchie.ipynb)
   
-    I created a program that calculate the Gram-Schmidt Process using vectors. This program was created from scratch.
+    I created a program that uses the Gram-Schmidt Process on vectors ans calculates their orthonormalized form. This program was created from scratch using Python and numpy.
 
 6. [Gram-Shmidt Process with Function Spaces:]()
    - Polynomial Function Spaces:

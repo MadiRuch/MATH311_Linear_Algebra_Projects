@@ -16,11 +16,15 @@ Here's a list of projects for this course:
 
    For this lab, we decoded a secret polynomial from data point using linear algebra.
 
-5. [Sports Teams Rankings:](https://github.com/MadiRuch/MATH311_Linear_Algebra_Projects/blob/main/Sports_Teams_RankingsDONE.ipynb)
+4. [Sports Teams Rankings:](https://github.com/MadiRuch/MATH311_Linear_Algebra_Projects/blob/main/Sports_Teams_RankingsDONE.ipynb)
   
    Using game data to rank the strength of teams using linear algebra. Using this data we would be able to predict winning teams, and by how much the team was projected to win by.
 
-6. [Gram-Schmidt Process:](https://github.com/MadiRuch/MATH311_Linear_Algebra_Projects/blob/main/gram_schmidt_calculation_madi_ruchie.ipynb)
+5. [Gram-Schmidt Process:](https://github.com/MadiRuch/MATH311_Linear_Algebra_Projects/blob/main/gram_schmidt_calculation_madi_ruchie.ipynb)
   
     I created a program that calculate the Gram-Schmidt Process using vectors. This program was created from scratch.
+
+6. [Gram-Shmidt Process with Function Spaces:]()
+   - Polynomial Function Spaces:
+   - 
    
